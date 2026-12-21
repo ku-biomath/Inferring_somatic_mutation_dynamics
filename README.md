@@ -14,6 +14,7 @@ This repository contains the Python implementation for the following article:
 ## Repository Structure
 - `markov_chain_ABCSMC_SymBr.ipynb`: Inter-branch SNV calculation and model fitting via ABC-SMC under symmetric branching architecture.
 - `markov_chain_ABCSMC_SymBr_StemNumFix.ipynb`: Inter-branch SNV calculation and model fitting via ABC-SMC under symmetric branching architecture with fixed number of stem cells.
+- `markov_chain_ABCSMC_SymBr_Hetero.ipynb`: Inter-branch SNV calculation and model fitting via ABC-SMC under symmetric branching architecture to homo-to-hetero SNVs.
 - `markov_chain_ABCSMC_AsymBr.ipynb`: Inter-branch SNV calculation and model fitting via ABC-SMC under Asymmetric branching architecture.
 - `markov_chain_ABCSMC_AsymBr_StemNumFix.ipynb`: Inter-branch SNV calculation and model fitting via ABC-SMC under Asymmetric branching architecture with fixed number of stem cells.
 - `markov_chain_plotting_SymBr.ipynb`: Visualization of model predictions based on MAP (Maximum A Posteriori) parameters under symmetric branching architecture.
